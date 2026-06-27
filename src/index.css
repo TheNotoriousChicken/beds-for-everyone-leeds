@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@config "../tailwind.config.js";
+
+@theme {
+  --color-offwhite: #f7f4ef;
+  --color-charcoal: #1e1e1e;
+  --color-sage: #7a8c6e;
+  --color-terracotta: #c07a5a;
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", Inter, sans-serif;
+}
+
+body {
+  background-color: var(--color-offwhite);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
